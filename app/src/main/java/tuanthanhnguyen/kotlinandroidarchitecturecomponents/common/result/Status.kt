@@ -19,5 +19,6 @@
 package tuanthanhnguyen.kotlinandroidarchitecturecomponents.common.result
 
 enum class Status {
+
     SUCCESS, ERROR, LOADING
 }

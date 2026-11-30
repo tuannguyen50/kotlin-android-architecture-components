@@ -22,6 +22,14 @@
     <data>
 
         <variable
+            name="baseUnsplashUrl"
+            type="String" />
+
+        <variable
+            name="utmParams"
+            type="String" />
+
+        <variable
             name="photo"
             type="tuanthanhnguyen.kotlinandroidarchitecturecomponents.model.Photo" />
     </data>
@@ -59,12 +67,15 @@
                 android:paddingTop="@dimen/padding_top_and_padding_bottom_user_name_text_in_grid_photo_item"
                 android:paddingEnd="@dimen/padding_start_and_padding_end_user_name_text_in_grid_photo_item"
                 android:paddingBottom="@dimen/padding_top_and_padding_bottom_user_name_text_in_grid_photo_item"
-                android:text="@{photo.user.name}"
                 android:textAppearance="?android:textAppearanceSmall"
                 android:textColor="@color/white"
+                app:baseUnsplashUrl="@{baseUnsplashUrl}"
                 app:layout_constraintBottom_toBottomOf="@+id/photo_app_compat_image_view"
                 app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent" />
+                app:layout_constraintStart_toStartOf="parent"
+                app:name="@{photo.user.name}"
+                app:userUrl="@{photo.user.userLinks.html}"
+                app:utmParams="@{utmParams}" />
         </androidx.constraintlayout.widget.ConstraintLayout>
     </androidx.cardview.widget.CardView>
 </layout>

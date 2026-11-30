@@ -20,4 +20,5 @@
     <string name="app_name">KotlinAndroidArchitectureComponents</string>
     <string name="loading_state_button_retry">Retry</string>
     <string name="loading_state_unknown_error">Unknown error</string>
+    <string name="user_attribution"><![CDATA[Photo by <a href="%1$s">%2$s</a> on <a href="%3$s">Unsplash</a>]]></string>
 </resources>

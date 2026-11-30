@@ -28,7 +28,9 @@ import tuanthanhnguyen.kotlinandroidarchitecturecomponents.ui.common.DataBoundLi
 import tuanthanhnguyen.kotlinandroidarchitecturecomponents.model.Photo
 
 class PhotosAdapter(
-    private val dataBindingComponent: DataBindingComponent
+    private val dataBindingComponent: DataBindingComponent,
+    private val baseUnsplashUrl: String,
+    private val utmParams: String
 ) : DataBoundListAdapter<Photo, ItemPhotoBinding>() {
 
     override fun createBinding(parent: ViewGroup): ItemPhotoBinding {
@@ -43,6 +45,8 @@ class PhotosAdapter(
     }
 
     override fun bind(binding: ItemPhotoBinding, item: Photo) {
+        binding.baseUnsplashUrl = baseUnsplashUrl
+        binding.utmParams = utmParams
         binding.photo = item
     }
 

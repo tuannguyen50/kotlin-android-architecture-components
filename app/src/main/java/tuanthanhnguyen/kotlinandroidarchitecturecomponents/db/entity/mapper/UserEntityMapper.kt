@@ -24,6 +24,11 @@ import tuanthanhnguyen.kotlinandroidarchitecturecomponents.model.User
 object UserEntityMapper {
 
     fun userToUserEntity(user: User): UserEntity {
-        return UserEntity(user.id, user.username, user.name)
+        return UserEntity(
+            user.id,
+            user.username,
+            user.name,
+            UserLinksEmbeddedMapper.userLinksToUserLinksEmbedded(user.userLinks)
+        )
     }
 }

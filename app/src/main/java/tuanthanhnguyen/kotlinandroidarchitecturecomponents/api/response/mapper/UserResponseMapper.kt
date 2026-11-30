@@ -24,6 +24,11 @@ import tuanthanhnguyen.kotlinandroidarchitecturecomponents.model.User
 object UserResponseMapper {
 
     fun userResponseToUser(userResponse: UserResponse): User {
-        return User(userResponse.id, userResponse.username, userResponse.name)
+        return User(
+            userResponse.id,
+            userResponse.username,
+            userResponse.name,
+            UserLinksResponseMapper.userLinksResponseToUserLinks(userResponse.userLinksResponse)
+        )
     }
 }

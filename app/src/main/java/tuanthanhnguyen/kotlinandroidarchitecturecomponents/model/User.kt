@@ -21,5 +21,6 @@ package tuanthanhnguyen.kotlinandroidarchitecturecomponents.model
 data class User(
     val id: String,
     val username: String,
-    val name: String
+    val name: String,
+    val userLinks: UserLinks
 )
