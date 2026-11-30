@@ -91,7 +91,15 @@ class PhotosFragment : Fragment(), Injectable {
             resources.getDimensionPixelSize(R.dimen.grid_photo_item_spacing)
         val includeEdge = true
         val spanCount = 2
-        adapter = PhotosAdapter(dataBindingComponent)
+
+        val appName = getString(R.string.app_name)
+        val baseUnsplashUrl = "https://unsplash.com"
+        val utmParams = "?utm_source=$appName&utm_medium=referral"
+        adapter = PhotosAdapter(
+            dataBindingComponent,
+            baseUnsplashUrl,
+            utmParams
+        )
         binding.photosRecyclerView.apply {
             this.layoutManager = GridLayoutManager(context, spanCount)
             this.addItemDecoration(
